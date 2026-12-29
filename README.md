@@ -10,7 +10,7 @@
 
 <h2 align="right">I am learning these things.</h2>
 <h3 aligh="left">python| 100%</h3>
-<h3 aligh="left">AI|0%</h3>
+<h3 aligh="left">AI|5%</h3>
 
 <h2 aligh="right">Contact Me...</h2>
 <h5 aligh="left">shayankia856@gmail.com</h5>
